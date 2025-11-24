@@ -1,0 +1,33 @@
+        .culture {
+            margin: 30px 0;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background-color: #fff;
+            padding: 20px;
+        }
+        .cul-img {
+            width: 30%;
+        }
+        .cul-img img {
+            width: 100%;
+            height: auto;
+        }
+        .cul-con {
+            width: 70%;
+            padding: 20px;
+        }
+        .cul-con h3 {
+            font-size: 25px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .cul-con p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            text-align: justify;
+            margin: 0;
+        }
+
